@@ -1,10 +1,10 @@
 # Brawl Bros
 
-A 1-on-1 fighting game for Windows and Linux: nine fighters, two players at one computer, against the computer, or online with a friend.
+A 1-on-1 fighting game for Windows and Linux: ten fighters, two players at one computer, against the computer, or online with a friend.
 
-**[Download for Windows](https://github.com/STX05/BrawlBros-Releases/releases/latest/download/BrawlBros.exe)** (about 560 MB): start `BrawlBros.exe`. Windows may warn about an unknown publisher, because the file is not signed.
+**[Download for Windows](https://github.com/STX05/BrawlBros-Releases/releases/latest/download/BrawlBros.exe)** (about 575 MB): start `BrawlBros.exe`. Windows may warn about an unknown publisher, because the file is not signed.
 
-**[Download for Linux](https://github.com/STX05/BrawlBros-Releases/releases/latest/download/BrawlBros-Linux.tar.gz)** (about 490 MB, 64 bit): unpack it and start `BrawlBros.x86_64`.
+**[Download for Linux](https://github.com/STX05/BrawlBros-Releases/releases/latest/download/BrawlBros-Linux.tar.gz)** (about 510 MB, 64 bit): unpack it and start `BrawlBros.x86_64`.
 
 There is nothing to install. To play together, both choose **PLAY ONLINE**. One creates a room and tells the other the five-letter code. Both need the same version; Windows and Linux can play against each other.
 
